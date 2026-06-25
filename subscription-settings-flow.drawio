@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" modified="2026-06-02T15:53:00.000Z" agent="Cursor" version="24.7.17">
+  <diagram id="subscription-settings-flow" name="Схема настройки подписки">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Схема настройки подписки на уведомления" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="1">
+          <mxGeometry x="350" y="40" width="900" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="stage1" value="1. Канал и название&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Выбор Email или Telegram&lt;br&gt;Ввод названия подписки&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1E88E5;fontSize=16;fontStyle=1;arcSize=12;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="180" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="stage2" value="2. Выбор сущности&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;На что подписываемся&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=16;fontStyle=1;arcSize=12;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="stage3" value="3. Выбор типов уведомлений&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Набор типов зависит от выбранного канала&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FB8C00;fontSize=16;fontStyle=1;arcSize=12;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="180" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="stage4" value="4. Итоговый набор сущностей и подтверждение&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Расчет сервисов по выбранным сущностям&lt;br&gt;Проверка и сохранение подписки&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontSize=16;fontStyle=1;arcSize=12;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="180" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="contract" value="Контракты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="460" y="370" width="130" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="tags" value="Теги" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="630" y="370" width="130" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="agents" value="Агенты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="460" y="440" width="130" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="accessPoints" value="Точки доступа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="630" y="440" width="130" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Критерии внутри подписки объединяются по правилу ИЛИ. Сохранение доступно, если заполнено название и выбрана хотя бы одна сущность." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#C1C7D0;fontSize=13;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="560" width="700" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="stage1" target="stage2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="245" as="sourcePoint" />
+            <mxPoint x="440" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="stage2" target="stage3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="245" as="sourcePoint" />
+            <mxPoint x="840" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="stage3" target="stage4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1190" y="245" as="sourcePoint" />
+            <mxPoint x="1240" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edgeContract" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="stage2" target="contract">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeTags" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="stage2" target="tags">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeAgents" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="stage2" target="agents">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeAccessPoints" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="stage2" target="accessPoints">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net" modified="2026-06-03T13:05:00.000Z" agent="Cursor" version="24.7.17">
+  <diagram id="fr03-subscription-criteria" name="FR-03 Критерии подписки">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="FR-03. Логика попадания сервиса в подписку" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="1">
+          <mxGeometry x="250" y="30" width="1100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Создание или редактирование подписки" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1E88E5;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="150" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="selectCriteria" value="Пользователь выбирает один или несколько критериев включения сервисов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=15;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="135" width="330" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="contract" value="Контракт" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="390" y="310" width="140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="tag" value="Тег" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="570" y="310" width="140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="service" value="Сервис" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="750" y="310" width="140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="accessPoint" value="Точка доступа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="930" y="310" width="140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="agent" value="Агент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#43A047;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="310" width="140" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="orRule" value="Критерии внутри одной подписки объединяются по правилу ИЛИ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FB8C00;fontSize=15;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="135" width="340" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="check" value="Сервис совпал хотя бы с одним выбранным критерием?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;fontSize=14;fontStyle=1;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="460" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="exclude" value="Не включать сервис в расчетный набор подписки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#E53935;fontSize=14;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="170" y="650" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="include" value="Включить сервис в расчетный набор подписки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=14;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="590" y="650" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="deduplicate" value="Если сервис совпал с несколькими критериями, оставить одну запись сервиса" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="990" y="650" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="Итог: один сервис в рамках одной подписки не создает дублирующие уведомления" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#C1C7D0;fontSize=15;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="820" width="500" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="start" target="selectCriteria">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="selectCriteria" target="orRule">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="orRule" target="check">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCriteriaContract" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="selectCriteria" target="contract">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCriteriaTag" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="selectCriteria" target="tag">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCriteriaService" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="selectCriteria" target="service">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCriteriaAccessPoint" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="selectCriteria" target="accessPoint">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eCriteriaAgent" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#43A047;" edge="1" parent="1" source="selectCriteria" target="agent">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eNo" value="Нет" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#E53935;fontSize=13;fontStyle=1;" edge="1" parent="1" source="check" target="exclude">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eYes" value="Да" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#43A047;fontSize=13;fontStyle=1;" edge="1" parent="1" source="check" target="include">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eDeduplicate" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="include" target="deduplicate">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eResult" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="deduplicate" target="result">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fr05-non-conflicting-subscriptions" name="FR-05 Неконфликтность подписок">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="FR-05. Логика неконфликтной работы пересекающихся подписок" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="1">
+          <mxGeometry x="250" y="30" width="1300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Возникло сервисное событие или выполняется перерасчет настроек" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1E88E5;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="150" width="290" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="context" value="Определить пользователя, сервис, канал уведомлений и тип события" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=15;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="145" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="findSubscriptions" value="Найти активные подписки пользователя для этого канала" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FB8C00;fontSize=15;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="870" y="145" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="match" value="Сервис попадает в одну или несколько найденных подписок?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;fontSize=14;fontStyle=1;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="940" y="330" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="noNotification" value="Уведомление по этому каналу не отправляется" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#E53935;fontSize=14;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="520" width="300" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="collectTypes" value="Собрать включенные типы уведомлений из всех подходящих подписок" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="980" y="550" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="union" value="Объединить типы уведомлений без дублей&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Пример: Деградация + Отказ = оба типа включены&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="980" y="715" width="340" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="eventType" value="Тип текущего события входит в объединенный набор?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;fontSize=14;fontStyle=1;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="970" y="865" width="360" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="send" value="Отправить одно уведомление по выбранному каналу" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#43A047;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="895" width="300" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="skip" value="Не отправлять уведомление по этому типу события" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#E53935;fontSize=14;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="895" width="300" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="subscriptionA" value="Подписка A&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Email, сервис S-1, тип: Деградация&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E88E5;fontSize=13;arcSize=10;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="90" y="365" width="290" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="subscriptionB" value="Подписка B&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Email, сервис S-1, тип: Отказ&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E88E5;fontSize=13;arcSize=10;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="90" y="475" width="290" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="disableNote" value="Если подписку отключили или удалили, расчет выполняется по оставшимся активным подпискам. Типы, которые остаются включенными через другие подписки, не отключаются." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#C1C7D0;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="90" y="650" width="500" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="channelNote" value="Пересечение считается только внутри выбранного канала: Email и Telegram рассчитываются отдельно." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#C1C7D0;fontSize=14;fontStyle=1;arcSize=10;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="90" y="790" width="500" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="start" target="context">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="context" target="findSubscriptions">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="findSubscriptions" target="match">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eNoMatch" value="Нет" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#E53935;fontSize=13;fontStyle=1;" edge="1" parent="1" source="match" target="noNotification">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eMatch" value="Да" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#43A047;fontSize=13;fontStyle=1;" edge="1" parent="1" source="match" target="collectTypes">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eUnion" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="collectTypes" target="union">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eEventType" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#5E6C84;" edge="1" parent="1" source="union" target="eventType">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eSend" value="Да" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#43A047;fontSize=13;fontStyle=1;" edge="1" parent="1" source="eventType" target="send">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eSkip" value="Нет" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#E53935;fontSize=13;fontStyle=1;" edge="1" parent="1" source="eventType" target="skip">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eExampleA" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#1E88E5;" edge="1" parent="1" source="subscriptionA" target="collectTypes">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eExampleB" value="" style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#1E88E5;" edge="1" parent="1" source="subscriptionB" target="collectTypes">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
